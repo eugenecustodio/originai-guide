@@ -1,6 +1,6 @@
 # OriginAI Guide
 
-How [real-originai.com](https://real-originai.com) works, step by step: the website, the API and the GPU that runs the deepfake detectors, with every function linked to where it lives in the code, and the code itself.
+[real-originai.com](https://real-originai.com) is a website that checks whether the face in a video is a deepfake. This guide shows how it works, step by step: the website, the API and the GPU that runs the detectors. Every explanation opens the code behind it.
 
 **Open it: https://eugenecustodio.github.io/originai-guide/**
 
@@ -27,5 +27,6 @@ You can also download this repository (**Code → Download ZIP**), unzip it and 
 - Code from the public [originai-vast](https://github.com/eugenecustodio/originai-vast) repository (the GPU worker) links to its exact lines on GitHub.
 - Code from the website's repository, `originai-website`, is shown as it was at commit `2daaf09`; that repository is private, so there are no GitHub links for it.
 - All references are pinned to the versions that were live on October 18, 2026: website `2daaf09`, GPU worker `0453e98`.
+- The GPU worker has changed since then. In November 2026 it started serving a newer model (SwinFusion++), so thresholds and evidence maps shown in the guide may be the older ones. The [originai-vast](https://github.com/eugenecustodio/originai-vast) README describes the current worker.
 
 This is the public edition of a study guide made for the OriginAI thesis defense.
